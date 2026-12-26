@@ -1,4 +1,4 @@
-<img src="images/physical-cognition-lab.png" alt="Physical Cognition Lab" align="right" width="200">
+<img src="https://raw.githubusercontent.com/Physical-Cognition-Lab/.github/main/profile/images/physical-cognition-lab.png" alt="Physical Cognition Lab" align="right" width="200">
 
 # Welcome to the Physical Cognition Lab
 
